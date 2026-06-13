@@ -19,21 +19,20 @@ const html = `<!DOCTYPE html>
       align-items: center;
       justify-content: center;
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-      color: #e8e8e8;
+      background: #0a0a0a;
+      color: #fafafa;
       padding: 2rem;
     }
 
     .card {
       max-width: 520px;
       width: 100%;
-      background: rgba(255, 255, 255, 0.06);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 20px;
+      background: #111111;
+      border: 1px solid #1f1f1f;
+      border-radius: 12px;
       padding: 3rem 2.5rem;
       text-align: center;
-      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.35);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
       animation: fadeIn 0.8s ease-out;
     }
 
@@ -51,12 +50,12 @@ const html = `<!DOCTYPE html>
     .badge {
       display: inline-block;
       font-size: 0.75rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
+      font-weight: 500;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: #a78bfa;
-      background: rgba(167, 139, 250, 0.15);
-      border: 1px solid rgba(167, 139, 250, 0.3);
+      color: #737373;
+      background: #1a1a1a;
+      border: 1px solid #262626;
       border-radius: 999px;
       padding: 0.4rem 1rem;
       margin-bottom: 1.5rem;
@@ -64,19 +63,17 @@ const html = `<!DOCTYPE html>
 
     h1 {
       font-size: 2rem;
-      font-weight: 700;
+      font-weight: 600;
       line-height: 1.3;
       margin-bottom: 1rem;
-      background: linear-gradient(90deg, #fff, #c4b5fd);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
+      color: #fafafa;
+      letter-spacing: -0.02em;
     }
 
     p {
       font-size: 1.05rem;
       line-height: 1.7;
-      color: rgba(255, 255, 255, 0.65);
+      color: #737373;
       margin-bottom: 2rem;
     }
 
@@ -90,16 +87,16 @@ const html = `<!DOCTYPE html>
     .stack span {
       font-size: 0.85rem;
       padding: 0.45rem 0.9rem;
-      border-radius: 8px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: rgba(255, 255, 255, 0.8);
+      border-radius: 6px;
+      background: #1a1a1a;
+      border: 1px solid #262626;
+      color: #a3a3a3;
     }
 
     .dot {
-      width: 8px;
-      height: 8px;
-      background: #34d399;
+      width: 6px;
+      height: 6px;
+      background: #525252;
       border-radius: 50%;
       display: inline-block;
       margin-right: 0.4rem;
@@ -114,7 +111,7 @@ const html = `<!DOCTYPE html>
     .status {
       margin-top: 2rem;
       font-size: 0.85rem;
-      color: rgba(255, 255, 255, 0.45);
+      color: #525252;
     }
   </style>
 </head>
