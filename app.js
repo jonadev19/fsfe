@@ -126,7 +126,6 @@ const html = `<!DOCTYPE html>
       <span>JavaScript</span>
       <span>Node.js</span>
     </div>
-    <p class="status"><span class="dot"></span>Servidor activo en puerto 3000</p>
   </div>
 </body>
 </html>`;
